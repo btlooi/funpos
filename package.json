@@ -1,0 +1,25 @@
+{
+  "name": "pond-fishing-resort-pos",
+  "version": "1.0.0",
+  "description": "POS System for Pond Fishing Resort",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd server && npm run dev",
+    "client:dev": "cd client && npm run dev"
+  },
+  "keywords": [
+    "pos",
+    "fishing",
+    "resort",
+    "pond"
+  ],
+  "author": "Pond Fishing Resort",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^7.6.0"
+  }
+}

@@ -1,0 +1,84 @@
+<svg width="400" height="250" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="boatingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#74b9ff;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#0984e3;stop-opacity:0.9" />
+    </linearGradient>
+    <radialGradient id="sunGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fdcb6e;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#e17055;stop-opacity:0.7" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="250" fill="url(#boatingGradient)"/>
+  
+  <!-- Sun -->
+  <circle cx="350" cy="50" r="25" fill="url(#sunGradient)"/>
+  <g stroke="#fdcb6e" stroke-width="2" opacity="0.7">
+    <line x1="350" y1="15" x2="350" y2="25"/>
+    <line x1="385" y1="50" x2="375" y2="50"/>
+    <line x1="375" y1="25" x2="368" y2="32"/>
+    <line x1="375" y1="75" x2="368" y2="68"/>
+  </g>
+  
+  <!-- Water -->
+  <path d="M0 180 Q100 160 200 180 T400 180 L400 250 L0 250 Z" fill="#0984e3" opacity="0.6"/>
+  
+  <!-- Boat -->
+  <g>
+    <!-- Boat hull -->
+    <ellipse cx="200" cy="190" rx="60" ry="15" fill="#8B4513"/>
+    <ellipse cx="200" cy="187" rx="55" ry="12" fill="#D2691E"/>
+    
+    <!-- Boat interior -->
+    <ellipse cx="200" cy="185" rx="45" ry="8" fill="#A0522D"/>
+    
+    <!-- Mast -->
+    <rect x="199" y="120" width="2" height="65" fill="#654321"/>
+    
+    <!-- Sail -->
+    <path d="M201 125 Q230 135 235 155 Q230 175 201 180 Z" fill="#FFFFFF" opacity="0.9"/>
+    <path d="M201 125 Q230 135 235 155" stroke="#E0E0E0" stroke-width="1" fill="none"/>
+    
+    <!-- Flag -->
+    <rect x="201" y="120" width="15" height="8" fill="#FF6B6B"/>
+    
+    <!-- Oars -->
+    <ellipse cx="160" cy="190" rx="25" ry="3" fill="#8B4513" transform="rotate(-30 160 190)"/>
+    <ellipse cx="240" cy="190" rx="25" ry="3" fill="#8B4513" transform="rotate(30 240 190)"/>
+  </g>
+  
+  <!-- Water ripples from boat -->
+  <g opacity="0.5">
+    <ellipse cx="200" cy="205" rx="40" ry="8" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <ellipse cx="200" cy="215" rx="55" ry="10" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+    <ellipse cx="200" cy="225" rx="70" ry="12" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+  </g>
+  
+  <!-- Clouds -->
+  <g opacity="0.6">
+    <circle cx="100" cy="60" r="15" fill="#FFFFFF"/>
+    <circle cx="115" cy="55" r="12" fill="#FFFFFF"/>
+    <circle cx="125" cy="65" r="10" fill="#FFFFFF"/>
+    
+    <circle cx="280" cy="80" r="12" fill="#FFFFFF"/>
+    <circle cx="290" cy="75" r="10" fill="#FFFFFF"/>
+    <circle cx="300" cy="85" r="8" fill="#FFFFFF"/>
+  </g>
+  
+  <!-- Birds -->
+  <g stroke="#FFFFFF" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M150 90 Q155 85 160 90"/>
+    <path d="M160 90 Q165 85 170 90"/>
+    <path d="M300 110 Q305 105 310 110"/>
+  </g>
+  
+  <!-- Water sparkles -->
+  <g opacity="0.8">
+    <circle cx="120" cy="200" r="1.5" fill="#FFFFFF"/>
+    <circle cx="280" cy="210" r="2" fill="#FFFFFF"/>
+    <circle cx="150" cy="220" r="1" fill="#FFFFFF"/>
+    <circle cx="320" cy="195" r="1.5" fill="#FFFFFF"/>
+  </g>
+</svg>

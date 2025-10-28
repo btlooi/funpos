@@ -1,0 +1,31 @@
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Gradient background -->
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#64B5F6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2196F3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0D47A1;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="highlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD54F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA000;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="400" fill="url(#bg)" />
+  
+  <!-- Decorative elements -->
+  <circle cx="100" cy="100" r="30" fill="rgba(255,255,255,0.1)" />
+  <circle cx="700" cy="300" r="50" fill="rgba(255,255,255,0.1)" />
+  <circle cx="400" cy="50" r="20" fill="rgba(255,255,255,0.1)" />
+  <circle cx="200" cy="350" r="40" fill="rgba(255,255,255,0.1)" />
+  
+  <!-- Abstract shapes -->
+  <rect x="600" y="100" width="80" height="80" fill="rgba(255,255,255,0.05)" transform="rotate(30 640 140)" />
+  <rect x="150" y="200" width="60" height="60" fill="rgba(255,255,255,0.05)" transform="rotate(-20 180 230)" />
+  
+  <!-- Highlight elements -->
+  <ellipse cx="300" cy="150" rx="60" ry="20" fill="url(#highlight)" opacity="0.3" />
+  <ellipse cx="500" cy="250" rx="80" ry="25" fill="url(#highlight)" opacity="0.2" />
+</svg>
